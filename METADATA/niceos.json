@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:bats-core:bats-core:*:*:*:*:*:*:*:*",
+      "reason": "github bats-core/bats-core"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:bats:bats:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "parallel",
+      "procps-ng"
+    ],
+    "Requires": [
+      "bash",
+      "parallel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/bats@1.13.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "14832ffdb4ee90d87a2d9dde6281d5c4e574c5ed88d4146bd7695d10e8c66da5",
+  "metadata_format": 2,
+  "package_dir": "bats",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/bats.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "bats-1.13.0.tar.gz",
+        "gost12": "61940d314d45d5106a543a24709cacf7443fda98f281fd60aa2f2bd5f4d5ee16",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "bats-1.13.0.tar.gz",
+        "remote_url": null,
+        "sha256": "a85e12b8828271a152b338ca8109aa23493b57950987c8e6dff97ba492772ff3",
+        "size": 178709,
+        "token": "bats-1.13.0.tar.gz",
+        "wanted": "bats-1.13.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.13.0-1",
+    "gost12": "31fee32ed561898730518b6be2aee21e08445bf665f9a3f7460e6eb48ced79fe",
+    "license": "MIT",
+    "name_tag": "bats",
+    "preprocessed_sha256": "56677a3e8d8aa1dbe997dc4a5b090705896c7b112b94e208d5f91e5367b2eef1",
+    "release": "1",
+    "sha256": "cc46b22695097313ab12b856a31e68e92c1f5602f74b147803d18c7deb5fcb49",
+    "summary": "Bats is a Bash testing framework",
+    "url": "https://github.com/bats-core/bats-core",
+    "version": "1.13.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "bats-core/bats-core"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

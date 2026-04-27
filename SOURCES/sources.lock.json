@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "bats-1.13.0.tar.gz",
+      "gost12": "61940d314d45d5106a543a24709cacf7443fda98f281fd60aa2f2bd5f4d5ee16",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "bats-1.13.0.tar.gz",
+      "remote_url": null,
+      "sha256": "a85e12b8828271a152b338ca8109aa23493b57950987c8e6dff97ba492772ff3",
+      "size": 178709,
+      "token": "bats-1.13.0.tar.gz",
+      "wanted": "bats-1.13.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "bats",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.13.0-1",
+    "name": "bats",
+    "release": "1",
+    "version": "1.13.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "bats.spec",
+    "gost12": "31fee32ed561898730518b6be2aee21e08445bf665f9a3f7460e6eb48ced79fe",
+    "preprocessed_sha256": "56677a3e8d8aa1dbe997dc4a5b090705896c7b112b94e208d5f91e5367b2eef1",
+    "sha256": "cc46b22695097313ab12b856a31e68e92c1f5602f74b147803d18c7deb5fcb49"
+  }
+}

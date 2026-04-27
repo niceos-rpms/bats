@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/bats-core/bats-core"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "bats",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "bats"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.13.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cc46b22695097313ab12b856a31e68e92c1f5602f74b147803d18c7deb5fcb49"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "14832ffdb4ee90d87a2d9dde6281d5c4e574c5ed88d4146bd7695d10e8c66da5"
+        }
+      ],
+      "purl": "pkg:rpm/bats@1.13.0-1",
+      "type": "library",
+      "version": "1.13.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a85e12b8828271a152b338ca8109aa23493b57950987c8e6dff97ba492772ff3"
+        }
+      ],
+      "name": "bats-1.13.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "bats-1.13.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "bats-1.13.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/bats-core/bats-core"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "bats",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "bats"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.13.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cc46b22695097313ab12b856a31e68e92c1f5602f74b147803d18c7deb5fcb49"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "14832ffdb4ee90d87a2d9dde6281d5c4e574c5ed88d4146bd7695d10e8c66da5"
+        }
+      ],
+      "purl": "pkg:rpm/bats@1.13.0-1",
+      "type": "library",
+      "version": "1.13.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
